@@ -12,8 +12,8 @@ Owner of **MSZ Studio** and a passionate Software Developer focused on engineeri
 **About Me**
 
 
-> Name: Mohammad
-> Company: MSZ Studio
+ Name: Mohammad
+ Company: MSZ Studio
  Role: Owner & Software Developer
  Focus: AI / Cybersecurity / Automation / APIs
  Stack: Node.js / Python / PHP / .NET / PostgreSQL
